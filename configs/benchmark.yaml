@@ -1,0 +1,29 @@
+seed: 20261225
+paths:
+  data_root: data/raw
+  cache_root: data/cache
+  results_root: results
+simulation:
+  wavelengths_nm: [400, 700]
+  wavelength_step_nm: 5
+  monk_levels: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  illuminants: [D65, warm_led, fluorescent]
+  jpeg_quality: [70, 85, 100]
+  samples_per_condition: 100
+splits:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+  group_key: case_id
+  minimum_test_cases_per_tone_band: 50
+skin_tone:
+  bands:
+    light: [1, 2, 3]
+    medium: [4, 5, 6, 7]
+    dark: [8, 9, 10]
+statistics:
+  bootstrap_replicates: 1000
+  seed: 20261225
+  tost_margins:
+    kappa: null # Set only after scientific justification, before analysis.
+    mae: null
